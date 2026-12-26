@@ -46,6 +46,8 @@ The CLI exits with status 0 on success, 1 on validation or file errors and 2 on 
 
 ## Test on a staging store
 
+For a small check with known results, follow the [two-variation import walkthrough](STAGING.md). It covers leading-zero SKUs, draft visibility, parent links, stock and a zero price. The walkthrough uses a separate two-row fixture.
+
 This workflow is for **new SKUs**. Validation only checks the input file. It cannot detect conflicts with your existing catalog or site-specific importer settings.
 
 1. Back up the store and use a staging copy. Check every parent and variation SKU against the catalog. Stop if any already exists.

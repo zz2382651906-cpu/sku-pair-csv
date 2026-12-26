@@ -1,6 +1,7 @@
 # Supplier data and exports should stay outside the repository.
 *.csv
 !example.csv
+!fixture.csv
 *.tsv
 *.xlsx
 *.xls
