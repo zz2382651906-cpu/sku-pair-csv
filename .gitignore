@@ -1,0 +1,10 @@
+# Supplier data and exports should stay outside the repository.
+*.csv
+!example.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+*.env
+*.local.json
+sample-out/

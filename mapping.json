@@ -1,0 +1,9 @@
+{
+  "group": "Parent SKU",
+  "name": "Product name",
+  "sku": "Variation SKU",
+  "price": "Price",
+  "stock": "Stock",
+  "color": "Color",
+  "size": "Size"
+}
